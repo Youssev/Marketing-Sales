@@ -2,7 +2,7 @@
 interactive Power BI dashboard analyzing supermarket sales by branch, city, gender, product line, and month.
 # Supermarket Sales Dashboard (Power BI)
 
-An interactive one-page Power BI report built for a data visualization lecture (`datavz_lec.pbix`). It explores supermarket sales by branch, city, gender, product line, and month, using a single flat data table.
+An interactive one-page Power BI report built for (`datavz_lec.pbix`). It explores supermarket sales by branch, city, gender, product line, and month, using a single flat data table.
 
 ## What's in the dashboard
 
